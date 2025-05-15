@@ -218,37 +218,37 @@ SWIFT employs a Decentralized Autonomous Organization mechanism that grants hold
 
 **Phase One Infrastructure Building and Network Launch from Q1 to Q3 2025**
 
-• Launch the SWIFT mainnet and complete technical validation of the POW and POS dual consensus
-• Deploy initial mining nodes and establish data incentive channels for early coin circulation
-• Initiate liquidity mining programs to attract early adopters and stimulate ecosystem growth
-• Introduce partnerships within the Serbalong ecosystem to integrate SWIFT with DePIN applications
+* Launch the SWIFT mainnet and complete technical validation of the POW and POS dual consensus
+* Deploy initial mining nodes and establish data incentive channels for early coin circulation
+* Initiate liquidity mining programs to attract early adopters and stimulate ecosystem growth
+* Introduce partnerships within the Serbalong ecosystem to integrate SWIFT with DePIN applications
 
 **Phase Two Community Development and Incentive Mechanism Optimisation from Q4 2025 to Q2 2026**
 
-• Build a global community spanning multiple languages and regions
-• Optimise incentive structures to increase participation in both staking and mining
-• Implement staged token burns to intensify deflation and enhance scarcity
-• Launch DAO governance to encourage miners and users to co‑govern the network
-• Develop cross‑chain technology to improve compatibility with other public blockchains
+* Build a global community spanning multiple languages and regions
+* Optimise incentive structures to increase participation in both staking and mining
+* Implement staged token burns to intensify deflation and enhance scarcity
+* Launch DAO governance to encourage miners and users to co‑govern the network
+* Develop cross‑chain technology to improve compatibility with other public blockchains
 
 **Phase Three Ecosystem Expansion and Cross‑Domain Collaboration from Q3 to Q4 2026**
 
-• Integrate with multiple DeFi and Web3 projects to broaden financial applications
-• Offer additional liquidity mining and wealth management tools to strengthen global market integration
-• Forge cross‑domain partnerships with smart hardware, health data and Internet‑of‑Things projects for diverse on‑chain use cases
+* Integrate with multiple DeFi and Web3 projects to broaden financial applications
+* Offer additional liquidity mining and wealth management tools to strengthen global market integration
+* Forge cross‑domain partnerships with smart hardware, health data and Internet‑of‑Things projects for diverse on‑chain use cases
 
 **Phase Four Technical Innovation and Network Upgrade from Q1 to Q2 2027**
 
-• Introduce next‑generation upgrades to increase network throughput and efficiency
-• Advance sustainable mining technologies to lower energy consumption and improve hash power utilization
-• Develop a Layer 2 solution to accelerate transactions and reduce fees
-• Deepen integration of blockchain with AI, IoT and other frontier technologies to create diversified applications
+* Introduce next‑generation upgrades to increase network throughput and efficiency
+* Advance sustainable mining technologies to lower energy consumption and improve hash power utilization
+* Develop a Layer 2 solution to accelerate transactions and reduce fees
+* Deepen integration of blockchain with AI, IoT and other frontier technologies to create diversified applications
 
 **Phase Five Global Deployment and Market Penetration from Q3 2027 onward**
 
-• Expand market presence worldwide and diversify industry use cases
-• Strengthen collaboration with leading financial institutions and payment platforms to drive real‑world adoption
-• Establish a global mining‑farm network to attract more operators into the SWIFT ecosystem
+* Expand market presence worldwide and diversify industry use cases
+* Strengthen collaboration with leading financial institutions and payment platforms to drive real‑world adoption
+* Establish a global mining‑farm network to attract more operators into the SWIFT ecosystem
 
 ## 6.2 Summary and Outlook
 
@@ -267,29 +267,29 @@ The future of SWIFT is full of possibilities. We remain committed to technology 
 # 7. Team and Partners
 
 **CEO – Alex Williams**
-• Over twenty years of experience in finance and blockchain technology
-• Expertise in crypto assets, global market development and digital economy growth
-• Leads SWIFT’s strategic planning and global ecosystem building
+* Over twenty years of experience in finance and blockchain technology
+* Expertise in crypto assets, global market development and digital economy growth
+* Leads SWIFT’s strategic planning and global ecosystem building
 
 **CTO – Benjamin Harris**
-• Blockchain technology expert, former core developer for Bitcoin
-• PhD in Computer Science from Stanford University
-• Focused on POW and POS dual consensus research, specializing in minecoin security and high‑performance network architecture
+* Blockchain technology expert, former core developer for Bitcoin
+* PhD in Computer Science from Stanford University
+* Focused on POW and POS dual consensus research, specializing in minecoin security and high‑performance network architecture
 
 **COO – Emily Johnson**
-• Fifteen years in fintech and global operations management
-• Senior leadership roles at leading financial institutions and technology firms
-• Oversees SWIFT’s global operations and ecosystem implementation, with expertise in market expansion and cross‑regional strategy
+* Fifteen years in fintech and global operations management
+* Senior leadership roles at leading financial institutions and technology firms
+* Oversees SWIFT’s global operations and ecosystem implementation, with expertise in market expansion and cross‑regional strategy
 
 **CFO – William Scott**
-• Eighteen years in international finance, investment and financial management
-• Specializes in crypto market capital operations and financial compliance
-• Responsible for capital structure optimization and risk management to ensure long‑term project stability
+* Eighteen years in international finance, investment and financial management
+* Specializes in crypto market capital operations and financial compliance
+* Responsible for capital structure optimization and risk management to ensure long‑term project stability
 
 **CMO – Olivia Brown**
-• Ten years in branding and global marketing of digital‑asset projects
-• Led market strategies and user growth for multiple international blockchain initiatives
-• Expert in Web3 marketing, community operations and global brand promotion, driving SWIFT’s market outreach and ecosystem growth
+* Ten years in branding and global marketing of digital‑asset projects
+* Led market strategies and user growth for multiple international blockchain initiatives
+* Expert in Web3 marketing, community operations and global brand promotion, driving SWIFT’s market outreach and ecosystem growth
 
 # 8. Compliance and Legal Framework
 
