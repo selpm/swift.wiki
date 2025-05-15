@@ -60,9 +60,9 @@ SWIFT’s dual consensus mechanism combining PoW and PoS brings multiple advanta
 
 **Energy saving and high efficiency：** PoW provides strong security in the early stage but incurs massive energy consumption and hashpower centralization. PoS replaces hash computations with coin staking, dramatically reducing energy use and supporting faster transaction confirmation and block creation. By combining PoW and PoS, SWIFT guarantees security while lowering energy consumption and improving transaction throughput.
 
-**Long-term incentives and ecosystem building： **The PoS mechanism enables holders to earn long‑term returns through staking. By aligning user interests with network growth, it fosters a healthy and stable community. Compared to PoW alone, SWIFT can better maintain network sustainability.
+**Long-term incentives and ecosystem building：** The PoS mechanism enables holders to earn long‑term returns through staking. By aligning user interests with network growth, it fosters a healthy and stable community. Compared to PoW alone, SWIFT can better maintain network sustainability.
 
-**Attack resistance and prevention of majority attacks： **PoW alone defends well against distributed attacks but can be vulnerable if hashpower is centralized. Integrating PoS raises the barrier for malicious attacks—an attacker must control both significant hashpower and a large stake, greatly increasing attack cost.
+**Attack resistance and prevention of majority attacks：** PoW alone defends well against distributed attacks but can be vulnerable if hashpower is centralized. Integrating PoS raises the barrier for malicious attacks—an attacker must control both significant hashpower and a large stake, greatly increasing attack cost.
 
 ## 2.3 Application of PoW and PoS in SWIFT
 
