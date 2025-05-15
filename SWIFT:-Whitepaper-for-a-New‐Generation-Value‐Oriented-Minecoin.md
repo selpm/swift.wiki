@@ -97,8 +97,11 @@ This allocation model ensures that the vast majority of tokens are distributed t
 
 ### 3.1.2 PoW Mining： hash power and Network Security Guarantee
 **Miner roles and working principle：** PoW mining is core to SWIFT. Miners solve complex puzzles to validate transactions and generate blocks. Their hash power directly impacts block‑generation speed and network security. Upon finding a valid solution, miners receive SWT rewards, ensuring decentralization and transaction immutability.
-**Hash power distribution and decentralization： **SWIFT’s PoW mechanism promotes decentralized hash distribution, allowing any miner with sufficient hash power to contribute. This prevents mining‑pool monopolies and secures fairness.
+
+**Hash power distribution and decentralization：** SWIFT’s PoW mechanism promotes decentralized hash distribution, allowing any miner with sufficient hash power to contribute. This prevents mining‑pool monopolies and secures fairness.
+
 **Miner rewards and incentives：** PoW miners earn block rewards plus transaction fees. As network participation grows, these rewards incentivize continued investment in hash power, sustaining SWIFT’s stable operation. Higher contribution yields higher SWT rewards.
+
 **Network security and attack resistance：** PoW ensures strong resistance to attack. To alter transactions, an attacker must control over fifty percent of Hash power—an impractical feat—thus PoW underpins SWIFT’s security and tamper resistance.
 
 ### 3.1.3 PoS Staking： Long‑Term Participation and Network Governance
